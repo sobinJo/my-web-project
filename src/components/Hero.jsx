@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import videoBg from '../assets/metal-bg.mp4';
 
+
 const Hero = () => {
     return (
         <section className="relative h-screen w-full overflow-hidden flex items-center justify-center bg-charcoal-900">
@@ -33,7 +34,7 @@ const Hero = () => {
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 1.5, delay: 0.5, ease: "easeOut" }}
-                    className="text-5xl md:text-8xl lg:text-9xl font-semibold text-white/90 tracking-tighter mb-10"
+                    className="text-5xl md:text-8xl lg:text-9xl font-bold text-amber-100 drop-shadow-[0_0_10px_rgba(255,191,0,0.2)] tracking-tighter mb-10"
                 >
                     JO'S METAL
                 </motion.h1>

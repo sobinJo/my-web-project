@@ -1,9 +1,10 @@
 import React from 'react';
+import { Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
-import Hero from './components/Hero';
-import GridGallery from './components/GridGallery';
 import Footer from './components/Footer';
 import CursorCanvas from './components/CursorCanvas';
+import Home from './pages/Home';
+import Portfolio from './pages/Portfolio';
 
 function App() {
     return (
@@ -13,8 +14,10 @@ function App() {
             <div className="flex flex-col w-full">
                 <Header />
                 <main className="flex-grow">
-                    <Hero />
-                    <GridGallery />
+                    <Routes>
+                        <Route path="/" element={<Home />} />
+                        <Route path="/portfolio" element={<Portfolio />} />
+                    </Routes>
                 </main>
                 <Footer />
             </div>
